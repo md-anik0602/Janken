@@ -1,0 +1,21 @@
+﻿<Window x:Class="janken.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:janken"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.Background>
+            <ImageBrush ImageSource="/they-play-rock-paper-scissors-e1445706539586-750x410.jpg"/>
+        </Grid.Background>
+        <StackPanel Margin="20">
+            <TextBlock Text="じゃんけんゲーム" FontSize="24" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,20"/>
+            <Button Content="グー" FontSize="18" Margin="0,0,0,10" Click="RockButton_Click" Width="336"/>
+            <Button Content="チョキ" FontSize="18" Margin="0,0,0,10" Click="ScissorsButton_Click" Width="310"/>
+            <Button Content="パー" FontSize="18" Margin="0,0,0,10" Click="PaperButton_Click" Width="333"/>
+            <TextBlock Name="ResultTextBlock" FontSize="18" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,20,0,0"/>
+        </StackPanel>
+    </Grid>
+</Window>

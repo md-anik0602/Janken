@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="hands-playing-rock-paper-scissors-game-flat-design-style-illustration-vector.jpg" />
+    <None Remove="they-play-rock-paper-scissors-e1445706539586-750x410.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="hands-playing-rock-paper-scissors-game-flat-design-style-illustration-vector.jpg" />
+    <Resource Include="they-play-rock-paper-scissors-e1445706539586-750x410.jpg" />
+  </ItemGroup>
+
+</Project>
